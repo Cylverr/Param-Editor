@@ -5,7 +5,7 @@ import React from "react";
 interface Param {
   id: number;
   name: string;
-  type: "string"; // Easily extendable to 'number' | 'select' etc.
+  type: "string";
 }
 
 interface ParamValue {
